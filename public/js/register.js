@@ -75,7 +75,7 @@ registerForm.addEventListener('submit', async (event) => {
                     full_name: fullName,
                     id_no: idNumber,
                     student_number: studentNumber,
-                    phone,
+                    phone: phone,
                     university_id: universityId
                 }
             }
