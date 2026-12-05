@@ -70,6 +70,7 @@ registerForm.addEventListener('submit', async (event) => {
             email,
             password,
             options: {
+                emailRedirectTo: new URL('./index.html', window.location.href).href,
                 data: {
                     full_name: fullName,
                     id_no: idNumber,
