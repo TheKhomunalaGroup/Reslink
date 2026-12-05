@@ -1,4 +1,15 @@
-
+<!--
+    This is the login page for the Reslink Student Portal.
+    It provides a form for users to enter their email and password to log in.
+    The form uses the POST method to submit the data.
+    The page includes a link to the external stylesheet "style.css" for styling.
+    The page also includes a logo image at the top of the login form.
+    The login form has two input fields: one for the email and one for the password.
+    The login form has a submit button to log in.
+    The page is structured with a container div that holds the logo and the login form.
+    The page is designed to be responsive and user-friendly.
+    The page is part of the Reslink Student Portal, which is a platform for students to find and apply for accommodations.
+    The page is written in HTML and follows best practices for web development. 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,7 +25,7 @@
             <img src="src/logo.png" alt="Logo">
         </div>
     </div>
-        <form action="" class="login-form">
+        <form method="post" class="login-form">
             <div class="input-group">
                 <label for="email">Email</label>
                 <input type="email" id="email" name="email" required>
@@ -29,3 +40,19 @@
 </body>
 
 </html>
+
+-->
+
+<form class="login-form">
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="username" required>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password"
+           autocomplete="current-password" required>
+
+    <button type="submit">Sign in</button>
+    <p id="login-status" role="status"></p>
+</form>
+
+<script type="module" src="./js/login.js"></script>
