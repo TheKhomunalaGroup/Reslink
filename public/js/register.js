@@ -1,5 +1,7 @@
 import { db } from '../shared/api.js';
 
+const homeUrl = new URL('./index.html', window.location.href).href;
+
 const registerForm = document.querySelector('.register-form');
 const registerBtn = registerForm.querySelector('.register-btn');
 const universitySelect = document.getElementById('university');
@@ -70,7 +72,7 @@ registerForm.addEventListener('submit', async (event) => {
             email,
             password,
             options: {
-                emailRedirectTo: new URL('./index.html', window.location.href).href,
+                emailRedirectTo: homeUrl,
                 data: {
                     full_name: fullName,
                     id_no: idNumber,
@@ -87,7 +89,7 @@ registerForm.addEventListener('submit', async (event) => {
 
         registerForm.reset();
         if (data.session) {
-            window.location.replace('./index.html');
+            window.location.assign(homeUrl);
         return;
 }
         registerStatus.textContent = data.session

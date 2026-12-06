@@ -6,49 +6,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <title>Singo Reslink</title>
 </head>
 <body>
    <header>
-    <div class="navbar">
-        <div class="logo">
-            <img src="src/logo.png" alt="Logo">
-        </div>
-        <div class="searchbar">
-            <input type="text" id="search-input" placeholder="Search...">
-            <button type="submit" id="search-btn"><i class="fa-solid fa-search"></i></button>
-        </div>
+        <div class="navbar">
+            <div class="logo">
+                <img src="src/logo.png" alt="Logo">
+            </div>
 
-        <div class="nav-items">
+            <div class="searchbar">
+                <input type="text" id="search-input" placeholder="Search...">
+                <button type="submit" id="search-btn"><i class="fa-solid fa-search"></i></button>
+            </div>
+
+            <div class="nav-items">
+                
             <nav>
                 <a href="accommodation.html">Accommodations</a>
-                <a href="register.html">Register</a>
-                <a href="login.html">Login</a>
+                <div class="auth" hidden>
+                    <a href="register.html">Register</a>
+                    <a href="login.html">Login</a>
+                </div>
+                <div class="profile" hidden>
+                    <p class="username"></p>
+                    <p class="profile-icon"><i class="fa-solid fa-user"></i></p>
+                </div>
             </nav>
+            
+        </div>
+        <div class="menu">
+            <i class="fa-solid fa-bars"></i>
         </div>
     </div>
    </header>
    <section class="hero-section">
-    <div class="hero-text">
-        <h1>Find Your Student Home</h1>
-        <p>Official accredited residences across major SA campuses. Secure, load shedding resilient, and verified.</p>
-        <a href="#residences" class="apply">Apply For Accommodation</a>
-    </div>
-    <div class="hero-pic">
-        <img src="src/hero-bg.jpg" alt="" class="hero-img">
-    </div>
-   </section>
-   
-   <section class="steps">
-   
-    <div class="application-steps">
-        <div class="steps-head">
-            <h3>Simple 3-Step Application Process</h3>
-            <p>No waiting in lines outside administration blocks. Complete your entire placement cycle from your device.</p>
+        <div class="hero-text">
+            <h1>Find Your Student Home</h1>
+            <p>Official accredited residences across major SA campuses. Secure, load shedding resilient, and verified.</p>
+            <a href="#residences" class="apply">Apply For Accommodation</a>
         </div>
-        <div class="steps-cards">
+        <div class="hero-pic">
+            <img src="src/hero-bg.jpg" alt="" class="hero-img">
+        </div>
+   </section>
+
+    <section class="steps">
+   
+        <div class="application-steps">
+            <div class="steps-head">
+                <h3>Simple 3-Step Application Process</h3>
+                <p>No waiting in lines outside administration blocks. Complete your entire placement cycle from your device.</p>
+            </div>
+            <div class="steps-cards">
             
             <div class="step-card">
                 <div class="step-No">
@@ -81,8 +92,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
 
         </div>
-    </div>
+        </div>
    </section>
+   
    <section id="residences">
         <div class="view-res">
             <div class="accredited">
@@ -197,4 +209,6 @@ inspection complaint with CHE gazetted norms</p>
     </section>
     <footer></footer>
 </body>
+<script type="module" src="./home-auth.js"></script>
+
 </html>
